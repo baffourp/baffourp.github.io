@@ -130,13 +130,11 @@ a:focus-visible { outline: 3px solid #e7b45c; outline-offset: 4px; }
   .index-page .highlights-heading { padding: 18px 16px; }
 }
 
-/* Compact affiliations: official organization logos with accessible names. */
-.affiliation-logos { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 12px; }
-.organization-logo { display: flex; align-items: center; justify-content: center; flex: 0 0 calc((100% - 28px) / 3); min-width: 0; min-height: 112px; padding: 18px; border: 1px solid #e1e6ea; border-radius: 8px; background: #fff; transition: border-color .2s, box-shadow .2s; }
-.organization-logo:hover { border-color: #9db2bf; box-shadow: 0 4px 14px rgba(20,44,58,.08); }
-.organization-logo img { display: block; width: auto; max-width: 100%; height: auto; max-height: 76px; object-fit: contain; }
-@media (max-width: 575px) {
-  .affiliation-logos { gap: 12px; }
-  .organization-logo { flex-basis: calc((100% - 12px) / 2); min-height: 104px; padding: 16px; }
-  .organization-logo img { max-height: 70px; }
+/* Keep affiliation logos compact, with consistent display bounds. */
+.affiliation-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 8px; padding-top: 16px; border-top: 1px solid #e5e9ec; }
+.organization-logo { display: flex; align-items: center; justify-content: center; flex: 0 0 calc((100% - 48px) / 4); min-width: 0; height: 84px; padding: 10px; border-radius: 4px; }
+.organization-logo:hover { background: #f5f7f8; }
+.organization-logo img { display: block; width: 152px; height: 60px; max-width: 100%; max-height: 60px; object-fit: contain; }
+@media (max-width: 767px) {
+  .organization-logo { flex-basis: calc((100% - 16px) / 2); }
 }
