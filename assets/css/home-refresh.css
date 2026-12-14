@@ -74,6 +74,42 @@ a:focus-visible { outline: 3px solid #e7b45c; outline-offset: 4px; }
   .site-button:hover { transform: none; }
 }
 /* Shared gray header bands for the homepage sections. */
+/* Education timeline and CV request card. */
+.resume-section-label { display: flex; align-items: center; gap: 10px; font-size: 23px; font-weight: 700; margin: 0 0 22px; }
+.resume-section-label i { color: #087aaa; }
+.education-path { position: relative; padding-left: 26px; }
+.education-path::before { content: ""; position: absolute; left: 8px; top: 28px; bottom: 28px; width: 2px; background: #cee1e9; }
+.education-card { position: relative; padding: 24px 26px; margin-bottom: 20px; border: 1px solid #dce5eb; border-radius: 10px; background: #fff; }
+.education-card:last-child { margin-bottom: 0; }
+.education-marker { display: grid; place-items: center; position: absolute; left: -36px; top: 24px; width: 34px; height: 34px; border: 4px solid #fff; border-radius: 50%; background: #087aaa; color: #fff; font-size: 15px; }
+.education-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; }
+.education-date { color: #08638a; font-size: 13px; font-weight: 700; }
+.institution-mark { background: #edf5f8; color: #355569; padding: 5px 9px; font-size: 11px; font-weight: 700; letter-spacing: 1px; border-radius: 4px; }
+.education-card h4 { font-size: 24px; font-weight: 700; margin: 0 0 10px; }
+.education-institution { font-size: 15px; font-weight: 600; line-height: 1.5; margin-bottom: 4px; }
+.education-location { color: #687680; font-size: 13px; margin-bottom: 14px; }
+.education-focus { color: #50636f; font-size: 13px; margin-bottom: 0; line-height: 1.7; }
+.education-honor { display: inline-flex; gap: 6px; align-items: center; color: #72521b; background: #fbf5e8; border-radius: 20px; padding: 5px 10px; font-size: 12px; }
+.education-details { margin-top: 18px; padding-top: 14px; border-top: 1px solid #e7edf0; font-size: 13px; line-height: 1.7; }
+.education-details summary { color: #08638a; font-weight: 600; cursor: pointer; }
+.education-details p { margin: 12px 0 0; color: #4b5e69; }
+.education-details summary:focus-visible { outline: 2px solid #087aaa; outline-offset: 4px; }
+.resume-cv-card { padding: 30px 24px; border-radius: 12px; background: #f1f6f9; border: 1px solid #dce5eb; text-align: center; }
+.cv-document-art { display: grid; place-items: center; width: 118px; height: 118px; margin: 0 auto 26px; border-radius: 50%; background: #dcecf4; color: #087aaa; font-size: 69px; }
+.resume-cv-card h3 { font-size: 30px; font-weight: 700; margin-bottom: 22px; }
+.resume-cv-card .section-kicker { font-size: 10px; }
+.cv-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 10px; text-align: left; margin-bottom: 28px; }
+.cv-topics span { display: flex; align-items: center; gap: 8px; color: #4c6372; font-size: 12px; }
+.cv-topics i { font-size: 19px; color: #087aaa; }
+.resume-cv-card .site-button { padding: 12px 15px; font-size: 14px; }
+.resume-cv-card .cv-help { margin-bottom: 0; font-size: 12px; }
+@media (max-width: 575px) {
+  .education-path { padding-left: 22px; }
+  .education-card { padding: 20px 17px; }
+  .education-marker { left: -32px; }
+  .education-card h4 { font-size: 22px; }
+  .education-institution { font-size: 14px; }
+}
 .index-page .section-title,
 .index-page .highlights-heading {
   background: #e5e5e5;
