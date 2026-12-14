@@ -38,28 +38,38 @@
 
   <!-- Publications Styles -->
   <style>
+    #publications .section-title {
+      background: #e5e5e5;
+      padding: 22px 24px;
+      margin-bottom: 30px;
+    }
+    #publications .section-title h2 { color: #333; margin-bottom: 10px; padding-bottom: 0; }
+    #publications .section-title h2::after { display: none; }
+    #publications .section-title p { color: #444; font-size: 14px; }
     .pub-filter-btn {
-      font-size: 13px; padding: 5px 14px; border-radius: 20px;
+      font-size: 13px; padding: 5px 14px; border-radius: 4px;
       border: 1px solid #ccc; background: #fff; color: #555;
       cursor: pointer; transition: all 0.2s;
     }
     .pub-filter-btn.active, .pub-filter-btn:hover {
-      background: #f0f0f0; color: #111; border-color: #999;
+      background: #8b1818; color: #fff; border-color: #8b1818;
     }
-    .pub-item {
-      display: flex; gap: 14px; padding: 14px 0;
-      border-bottom: 1px solid #eee;
+    .pub-filter-btn:focus-visible { outline: 2px solid #8b1818; outline-offset: 3px; }
+    .pub-item { margin-bottom: 30px; color: #333; font-size: 17px; line-height: 1.65; }
+    .pub-title { font-family: inherit; font-size: 18px; font-weight: 700; line-height: 1.6; margin: 0; }
+    .pub-num { color: #8b1818; font-weight: 400; }
+    .pub-title a, .pub-note a { color: #8b1818; text-decoration: underline; text-underline-offset: 3px; }
+    .pub-title a:hover, .pub-note a:hover { color: #5c1010; }
+    .pub-details { margin-left: 30px; }
+    .pub-authors, .pub-meta, .pub-note { margin: 0; }
+    .pub-authors strong, .pub-meta strong { font-weight: 700; }
+    .pub-note a { font-weight: 700; }
+    @media (max-width: 575px) {
+      #publications .section-title { padding: 18px 16px; }
+      .pub-title { font-size: 16px; }
+      .pub-item { font-size: 15px; margin-bottom: 24px; }
+      .pub-details { margin-left: 22px; }
     }
-    .pub-num { font-size: 13px; font-weight: 600; color: #888; min-width: 26px; text-align: right; padding-top: 2px; }
-    .pub-title { font-size: 14px; font-weight: 600; color: #222; line-height: 1.5; margin-bottom: 4px; }
-    .pub-authors { font-size: 13px; color: #555; line-height: 1.5; margin-bottom: 4px; }
-    .pub-authors strong { color: #111; }
-    .pub-meta { font-size: 12px; color: #888; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    .pub-journal { font-style: italic; }
-    .pub-badge-award { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #fef3cd; color: #856404; font-weight: 600; }
-    .pub-badge-conf  { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: #d0e9ff; color: #0a58ca; font-weight: 600; }
-    .pub-link { font-size: 12px; color: #0a58ca; text-decoration: none; }
-    .pub-link:hover { text-decoration: underline; }
   </style>
 </head>
 
@@ -157,7 +167,7 @@ Outside the lab, I'm interested in philosophy, spending time in nature, and cars
                   <li><i class="bi bi-chevron-right"></i> <strong>Affiliation :</strong> <span>American Chemical Society (ACS) </span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Affiliation :</strong> <span>Ghana Chemical Society (GCS)</span></li>
                   <li><i class="bi bi-chevron-right"></i> <strong>Affiliation :</strong> <span>National Organization for the Professional Development of Black Chemists and Chemical Engineers (NOBCChE) </span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Norman, Oklahoma</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Oklahoma City, OK</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
@@ -299,7 +309,7 @@ Outside the lab, I'm interested in philosophy, spending time in nature, and cars
               <h4>George Baffour Pipim</h4>
               <p><em>Researcher with expertise in quantum chemistry for simulating dynamics and spectroscopic signatures of functional molecular systems.</em></p>
               <ul>
-                <li>Norman, Oklahoma</li>
+                <li>Oklahoma City, OK</li>
                 <li>baffourp@ou.edu</li>
               </ul>
             </div>
@@ -358,11 +368,10 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
 
           <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
             <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-Catalysis">Catalysis</li>
             <li data-filter=".filter-Propellants">Propellants</li>
             <li data-filter=".filter-Materials">Materials</li>
             <li data-filter=".filter-Drug">Drug Scaffolds</li>
-            <li data-filter=".filter-books">Methods</li>
+            <li data-filter=".filter-Methods">Methods</li>
           </ul>
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
@@ -376,11 +385,11 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
               </div>
             </div>
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Catalysis">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Methods">
               <div class="portfolio-wrap">
-                <a href="portfolio-details1.html">
-                  <img src="assets/img/portfolio/cat1.png" class="img-fluid" alt="">
-                  <div class="portfolio-links">Photoreduction of CO<sub>2</sub></div>
+                <a href="portfolio-qm-ml.html">
+                  <img src="assets/img/portfolio/qm-ml-additive-partition.png" class="img-fluid" style="object-fit:contain; background:#fff;" alt="Additive QM/ML embedding diagram showing quantum and machine-learning regions and their interactions.">
+                  <div class="portfolio-links">Additive QM/ML Embedding</div>
                 </a>
               </div>
             </div>
@@ -655,7 +664,7 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
                 <i class="bi bi-geo-alt flex-shrink-0"></i>
                 <div>
                   <h3>Address</h3>
-                  <p>Norman, Oklahoma</p>
+                  <p>Oklahoma City, OK</p>
                 </div>
               </div>
 
@@ -668,7 +677,7 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
               </div>
 
               <iframe
-                src="https://www.google.com/maps?q=Norman%2C%20Oklahoma&amp;output=embed"
+                src="https://www.google.com/maps?q=Oklahoma%20City%2C%20OK&amp;output=embed"
                 style="border:0; width:100%; height:270px;"
                 allowfullscreen
                 loading="lazy"
@@ -777,21 +786,15 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
   function renderPubs() {
     const filtered = activePubTag === 'all' ? pubData : pubData.filter(p => p.tags.includes(activePubTag));
     document.getElementById('pub-list').innerHTML = filtered.map(p => `
-      <div class="pub-item">
-        <div class="pub-num">${p.n}.</div>
-        <div class="pub-body">
-          <div class="pub-title">${p.title}</div>
-          <div class="pub-authors">${p.authors}</div>
-          <div class="pub-meta">
-            <span class="pub-journal">${p.journal}</span>
-            <span>${p.year} &middot; ${p.vol}</span>
-            ${p.badge === 'cover' ? '<span class="pub-badge-award">Front cover article</span>' : ''}
-            ${p.badge === 'award' ? '<span class="pub-badge-award">Top Cited Article 2022</span>' : ''}
-            ${p.badge === 'conf'  ? '<span class="pub-badge-conf">Conference</span>' : ''}
-            <a class="pub-link" href="${p.doi}" target="_blank">&rarr; link</a>
-          </div>
+      <article class="pub-item">
+        <h3 class="pub-title"><span class="pub-num">${p.n})</span> <a href="${p.doi}" target="_blank" rel="noopener">${p.title}</a></h3>
+        <div class="pub-details">
+          <p class="pub-authors">${p.authors}</p>
+          <p class="pub-meta"><em>${p.journal}</em>, <strong>${p.year}</strong>${p.vol ? ', ' + p.vol : ''}.</p>
+          ${p.badge === 'cover' ? '<p class="pub-note">Featured on the <a href="assets/img/testimonials/pccp-2026-front-cover.jpg" target="_blank" rel="noopener">front cover</a>.</p>' : ''}
+          ${p.badge === 'award' ? '<p class="pub-note">Recognized as a <strong>Top Cited Article in 2022</strong>.</p>' : ''}
         </div>
-      </div>
+      </article>
     `).join('');
   }
 
