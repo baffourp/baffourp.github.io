@@ -86,3 +86,10 @@ html { scroll-padding-top: 150px; }
   .site-page .section-title h1 { font-size: 30px; }
   .site-footer { padding: 26px 0; }
 }
+
+/* Two continuous photo columns, with each original image shown in full. */
+.travel-columns { column-count: 2; column-gap: 28px; }
+.travel-columns .travel-photo { display: inline-block; vertical-align: top; width: 100%; margin: 0 0 30px; break-inside: avoid; }
+.travel-columns .travel-photo img { width: 100%; height: auto; aspect-ratio: auto; }
+.travel-columns .travel-photo figcaption { padding: 12px 0 4px; }
+@media (max-width: 767px) { .travel-columns { column-count: 1; } }
