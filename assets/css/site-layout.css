@@ -93,3 +93,13 @@ html { scroll-padding-top: 150px; }
 .travel-columns .travel-photo img { width: 100%; height: auto; aspect-ratio: auto; }
 .travel-columns .travel-photo figcaption { padding: 12px 0 4px; }
 @media (max-width: 767px) { .travel-columns { column-count: 1; } }
+
+/* A small portrait in the introduction's upper-right corner. */
+.home-page .hero .hero-layout { grid-template-columns: minmax(0, 1fr) 180px; gap: 48px; align-items: start; }
+.home-page .hero-copy { max-width: 920px; }
+.home-page .hero-portrait { width: 180px; max-width: 180px; padding: 4px; justify-self: end; align-self: start; }
+@media (max-width: 991px) {
+  .home-page .hero .hero-layout { display: block; }
+  .home-page .hero-portrait { position: absolute; top: 0; right: 12px; width: 88px; max-width: 88px; padding: 3px; }
+  .home-page .hero-status { max-width: calc(100% - 110px); min-height: 44px; margin-top: 6px; margin-bottom: 38px; }
+}
