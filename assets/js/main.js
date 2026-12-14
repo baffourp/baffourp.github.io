@@ -199,7 +199,27 @@ document.querySelectorAll('#navmenu a[href^="#"]').forEach(link => {
       if (swiperElement.classList.contains("swiper-tab")) {
         initSwiperWithCustomPagination(swiperElement, config);
       } else {
-        new Swiper(swiperElement, config);
+        const isTravel = swiperElement.classList.contains('travel-carousel');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (isTravel && reducedMotion) config.autoplay.enabled = false;
+        const slider = new Swiper(swiperElement, config);
+        if (isTravel) {
+          const button = swiperElement.querySelector('.travel-play');
+          let userPaused = reducedMotion;
+          function updatePlayButton() {
+            button.querySelector('span').textContent = userPaused ? 'Play' : 'Pause';
+            button.querySelector('i').className = userPaused ? 'bi bi-play-fill' : 'bi bi-pause-fill';
+            button.setAttribute('aria-label', userPaused ? 'Play slideshow' : 'Pause slideshow');
+          }
+          updatePlayButton();
+          button.addEventListener('click', () => {
+            userPaused = !userPaused;
+            if (userPaused) slider.autoplay.stop(); else slider.autoplay.start();
+            updatePlayButton();
+          });
+          glightbox.on('open', () => slider.autoplay.stop());
+          glightbox.on('close', () => { if (!userPaused) slider.autoplay.start(); });
+        }
       }
     });
   }

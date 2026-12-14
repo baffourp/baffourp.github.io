@@ -140,14 +140,19 @@ a:focus-visible { outline: 3px solid #e7b45c; outline-offset: 4px; }
 }
 
 /* Personal photography gallery. */
-.travel-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 22px; }
 .travel-photo { margin: 0; min-width: 0; }
 .travel-photo > a { display: block; overflow: hidden; border-radius: 6px; background: #edf0f2; }
-.travel-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .25s ease; }
+.travel-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; transition: transform .25s ease; }
 .travel-photo a:hover img { transform: scale(1.025); }
 .travel-photo figcaption { padding-top: 12px; line-height: 1.5; }
 .travel-photo figcaption span { display: block; color: #23323c; font-size: 15px; font-weight: 600; }
 .travel-photo figcaption small { display: block; margin-top: 3px; color: #66747e; font-size: 13px; }
-@media (max-width: 991px) { .travel-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 575px) { .travel-gallery { grid-template-columns: 1fr; gap: 24px; } }
 @media (prefers-reduced-motion: reduce) { .travel-photo img { transition: none; } }
+
+.travel-carousel .swiper-slide { height: auto; }
+.travel-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 24px; }
+.travel-controls button { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-width: 40px; height: 40px; padding: 0 10px; border: 1px solid #dce3e8; border-radius: 5px; background: #fff; color: #23323c; }
+.travel-controls button:hover { background: #eef4f7; }
+.travel-controls button:focus-visible { outline: 3px solid #087aaa; outline-offset: 3px; }
+.travel-controls .travel-pagination { position: static; width: auto; min-width: 55px; color: #66747e; font-size: 13px; }
+.travel-controls .travel-play { font-size: 13px; margin-left: 12px; }
