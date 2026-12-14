@@ -73,3 +73,23 @@ a:focus-visible { outline: 3px solid #e7b45c; outline-offset: 4px; }
   .site-button { transition: none; }
   .site-button:hover { transform: none; }
 }
+/* Shared gray header bands for the homepage sections. */
+.index-page .section-title,
+.index-page .highlights-heading {
+  background: #e5e5e5;
+  padding: 22px 24px;
+  margin-bottom: 30px;
+}
+.index-page .section-title h2,
+.index-page .highlights-heading h2 {
+  color: #333;
+  padding-bottom: 0;
+}
+.index-page .section-title h2 { margin-bottom: 10px; }
+.index-page .section-title h2:only-child { margin-bottom: 0; }
+.index-page .section-title h2::after { display: none; }
+.index-page .section-title p { color: #444; }
+@media (max-width: 575px) {
+  .index-page .section-title,
+  .index-page .highlights-heading { padding: 18px 16px; }
+}
