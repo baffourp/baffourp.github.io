@@ -100,3 +100,11 @@ html { scroll-padding-top: 150px; }
 .travel-multirow .travel-photo figcaption span { font-size: 13px; }
 .travel-multirow .travel-photo figcaption small { font-size: 11px; margin-top: 2px; }
 @media (max-width: 767px) { .travel-multirow { --travel-row-height: 238px; } }
+
+/* School logos sit directly beneath the education-card abbreviations. */
+.education-school { float: right; display: flex; flex-direction: column; align-items: center; gap: 10px; width: 124px; margin: 0 0 12px 20px; }
+.education-school img { display: block; width: 116px; height: 64px; max-width: 100%; object-fit: contain; }
+.education-card .education-details { clear: both; }
+@media (max-width: 575px) {
+  .education-school { width: 88px; margin-left: 12px; gap: 8px; }
+}
