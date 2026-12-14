@@ -1,0 +1,32 @@
+#publications .section-title {
+      background: #e5e5e5;
+      padding: 22px 24px;
+      margin-bottom: 30px;
+    }
+    #publications .section-title h2 { color: #333; margin-bottom: 10px; padding-bottom: 0; }
+    #publications .section-title h2::after { display: none; }
+    #publications .section-title p { color: #444; font-size: 14px; }
+    .pub-filter-btn {
+      font-size: 13px; padding: 5px 14px; border-radius: 4px;
+      border: 1px solid #ccc; background: #fff; color: #555;
+      cursor: pointer; transition: all 0.2s;
+    }
+    .pub-filter-btn.active, .pub-filter-btn:hover {
+      background: #8b1818; color: #fff; border-color: #8b1818;
+    }
+    .pub-filter-btn:focus-visible { outline: 2px solid #8b1818; outline-offset: 3px; }
+    .pub-item { margin-bottom: 30px; color: #333; font-size: 17px; line-height: 1.65; }
+    .pub-title { font-family: inherit; font-size: 18px; font-weight: 700; line-height: 1.6; margin: 0; }
+    .pub-num { color: #8b1818; font-weight: 400; }
+    .pub-title a, .pub-note a { color: #8b1818; text-decoration: underline; text-underline-offset: 3px; }
+    .pub-title a:hover, .pub-note a:hover { color: #5c1010; }
+    .pub-details { margin-left: 30px; }
+    .pub-authors, .pub-meta, .pub-note { margin: 0; }
+    .pub-authors strong, .pub-meta strong { font-weight: 700; }
+    .pub-note a { font-weight: 700; }
+    @media (max-width: 575px) {
+      #publications .section-title { padding: 18px 16px; }
+      .pub-title { font-size: 16px; }
+      .pub-item { font-size: 15px; margin-bottom: 24px; }
+      .pub-details { margin-left: 22px; }
+    }

@@ -27,48 +27,42 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
+  <link href="assets/css/home-refresh.css?v=20261214-pages-1" rel="stylesheet">
+  <link href="assets/css/site-layout.css?v=20261214-pages-1" rel="stylesheet">
+  <script src="assets/js/site-navigation.js?v=20261214-pages-1" defer></script>
 </head>
 
-<body class="portfolio-details-page">
+<body class="site-page portfolio-details-page">
 
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/IMG_7068.jpg" alt="" class="img-fluid rounded-circle">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+  <header id="header" class="site-header">
+    <div class="container site-brand-row">
+      <a href="index.html" class="site-brand">
+        <img src="assets/img/IMG_7068.jpg" alt="" width="46" height="46">
+        <span><strong>George Baffour Pipim</strong><small>Theoretical &amp; Computational Chemist</small></span>
+      </a>
+      <div class="site-header-profiles">
+        <a href="https://scholar.google.com/citations?user=zI0VEhkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/george-baffour-pipim-0790ba162/" target="_blank" rel="noopener">LinkedIn <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+      </div>
+      <button type="button" class="header-toggle bi bi-list" aria-label="Open navigation" aria-expanded="false" aria-controls="navmenu"></button>
     </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <!-- Uncomment the line below if you also wish to use an image logo -->
-      <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">George Baffour Pipim</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <!--a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>-->
-      <!--a href="#" class="facebook"><i class="bi bi-facebook"></i></a>-->
-      <a href="https://github.com/baffourp" target="_blank" class="github" title="GitHub"><i class="bi bi-github"></i></a>
-      <a href="https://scholar.google.com/citations?user=zI0VEhkAAAAJ&hl=en" target="_blank" class="scholar" title="Google Scholar"><i class="bi bi-mortarboard-fill"></i></a>
-      <a href="https://www.linkedin.com/in/george-baffour-pipim-0790ba162/" class="linkedin"><i class="bi bi-linkedin"></i></a>
+    <div class="site-nav-band">
+      <nav id="navmenu" class="navmenu container" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About &amp; CV</a></li>
+          <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="beyond-the-lab.html">Beyond the Lab</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="index.html#portfolio"><i class="bi bi-beaker navicon"></i> Projects</a></li>
-        <li><a href="index.html#publications"><i class="bi bi-journal-bookmark navicon"></i> Publications</a></li>
-        <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> Research Interests</a></li>
-        <li><a href="index.html#testimonials"><i class="bi bi-newspaper navicon"></i> News</a></li>
-        <li><a href="index.html#beyond-the-lab"><i class="bi bi-camera navicon"></i> Beyond the Lab</a></li>
-        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
-      </ul>
-    </nav>
-
   </header>
 
-  <main class="main">
+  <main id="main-content" class="main">
 
     <!-- Page Title -->
     <div class="page-title dark-background">
@@ -86,7 +80,7 @@
     <!-- Portfolio Details Section -->
     <section id="portfolio-details" class="portfolio-details section">
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
 
         <div class="row gy-4">
           <div class="col-12 mb-3">
@@ -138,7 +132,7 @@
           </div>
 
           <div class="col-lg-4">
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
+            <div class="portfolio-info">
               <h3>Project information</h3>
               <ul>
                 <li><strong>Focus</strong>: Computational toolkit for OPP photocatalysts</li>
@@ -149,7 +143,7 @@
                 <li><strong>Benchmark study</strong>: <a href="https://doi.org/10.1021/acs.jctc.4c00005">Excited-state properties of chromophores and exciplexes (2024)</a></li>
               </ul>
             </div>
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
+            <div class="portfolio-description">
               <h2>Related study: excited-state method benchmarking</h2>
               <p>
                 This study assesses the performance of various meta-generalized gradient approximation (meta-GGA), global hybrid, and range-separated hybrid (RSH) 
@@ -177,6 +171,18 @@
 
   </main>
 
+  <footer class="site-footer">
+    <div class="container site-footer-inner">
+      <div><strong>George Baffour Pipim</strong><p>Quantum chemistry · QM/ML · Molecular simulation</p></div>
+      <div class="site-footer-links">
+        <a href="mailto:baffourp@ou.edu">baffourp@ou.edu</a>
+        <a href="contact.html">Contact &amp; CV requests</a>
+        <a href="https://github.com/baffourp" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+
   
 
   <!-- Scroll Top -->
@@ -198,7 +204,7 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261214-pages-1"></script>
 
 </body>
 

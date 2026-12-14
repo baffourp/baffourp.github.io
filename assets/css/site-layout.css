@@ -1,0 +1,88 @@
+/* Shared page layout and horizontal navigation. */
+html { scroll-padding-top: 150px; }
+.site-page { --nav-color: #fff; --nav-hover-color: #bce6f6; }
+.site-page .main { margin-left: 0; min-height: calc(100svh - 280px); }
+.skip-link { position: fixed; top: -100px; left: 18px; z-index: 10001; background: #fff; color: #143c51; padding: 12px 18px; border: 2px solid #087aaa; }
+.skip-link:focus { top: 10px; }
+.site-header { position: sticky; top: 0; z-index: 997; background: #fff; box-shadow: 0 1px 8px rgba(15,30,40,.1); }
+.site-brand-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 82px; padding-top: 14px; padding-bottom: 14px; }
+.site-brand { display: inline-flex; align-items: center; gap: 12px; color: #102937; text-decoration: none; min-width: 0; }
+.site-brand:hover { color: #087aaa; }
+.site-brand img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.site-brand strong { display: block; font: 700 23px/1.25 'Raleway', sans-serif; }
+.site-brand small { display: block; color: #62747e; font-size: 12px; margin-top: 4px; }
+.site-header-profiles { display: flex; gap: 22px; }
+.site-header-profiles a { color: #435965; font-size: 13px; }
+.site-header-profiles a:hover { color: #087aaa; }
+.site-header-profiles i { font-size: 11px; }
+.site-nav-band { background: #142b39; }
+.site-header .navmenu { padding: 0 12px; }
+.site-header .navmenu > ul { display: flex; align-items: stretch; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.site-header .navmenu > ul > li { position: static; }
+.site-header .navmenu a, .site-header .navmenu a:focus { display: flex; align-items: center; justify-content: center; padding: 15px 18px 12px; margin: 0; min-height: 50px; color: #e5edf2; font-size: 14px; line-height: 1.4; font-weight: 500; white-space: nowrap; border-bottom: 3px solid transparent; transition: color .15s, background .15s; }
+.site-header .navmenu a:hover, .site-header .navmenu .active, .site-header .navmenu .active:focus { color: #fff; background: #233f51; border-bottom-color: #62c0e6; }
+.site-header .header-toggle { display: none; }
+.site-page section { scroll-margin-top: 150px; }
+.site-page .section-title, .site-page .highlights-heading { background: #e5e5e5; padding: 22px 24px; margin-bottom: 30px; }
+.site-page .section-title h1, .site-page .section-title h2, .site-page .highlights-heading h2 { color: #333; padding-bottom: 0; }
+.site-page .section-title h1 { font-size: 34px; font-weight: 700; margin-bottom: 12px; }
+.site-page .section-title h1:only-child, .site-page .section-title h2:only-child { margin-bottom: 0; }
+.site-page .section-title h2::after { display: none; }
+.site-page .section-title p { color: #444; }
+.site-page .section-title h1 + p { margin-top: 0; }
+.site-page .hero { min-height: 0; padding: 64px 24px 56px; }
+.site-page .hero .hero-layout { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, .85fr); gap: 60px; align-items: center; }
+.site-page .hero-copy { min-width: 0; }
+.site-page .hero h1 { margin: 0; font: 700 clamp(36px, 3.6vw, 52px)/1.12 'Raleway', sans-serif; letter-spacing: -1.3px; color: #fff; }
+.site-page .hero-status { margin-bottom: 22px; }
+.site-page .hero p.hero-role { font-size: 22px; }
+.site-page .hero p.hero-position { font-size: 14px; line-height: 1.7; }
+.site-page .hero p.hero-intro { max-width: 740px; font-size: 19px; line-height: 1.65; margin-top: 20px; }
+.site-page .hero-portrait { padding: 8px; border: 1px solid rgba(220,235,245,.35); border-radius: 6px; background: rgba(235,244,250,.06); }
+.site-page .hero .hero-portrait img { position: static; inset: auto; width: 100%; height: auto; object-fit: contain; border-radius: 2px; }
+.site-page .hero-quote { margin-top: 30px; }
+.site-page .hero .hero-quote p { font-size: 13px; }
+.site-footer { background: #f1f4f6; border-top: 1px solid #dce4e8; padding: 30px 0; color: #3f5663; }
+.site-footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+.site-footer strong { color: #243f4d; font-size: 15px; }
+.site-footer p { margin: 6px 0 0; font-size: 12px; }
+.site-footer-links { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.site-footer-links a { color: #375b70; font-size: 13px; }
+@media (max-width: 1199px) and (min-width: 992px) {
+  .site-header .navmenu > ul { gap: 0; }
+  .site-header .navmenu a, .site-header .navmenu a:focus { padding-left: 15px; padding-right: 15px; }
+  .site-page .hero .hero-layout { gap: 34px; grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr); }
+}
+@media (max-width: 991px) {
+  html { scroll-padding-top: 90px; }
+  .site-page section { scroll-margin-top: 90px; }
+  .site-brand-row { min-height: 76px; gap: 12px; padding-top: 12px; padding-bottom: 12px; }
+  .site-brand strong { font-size: 20px; }
+  .site-brand small { font-size: 11px; }
+  .site-brand img { width: 40px; height: 40px; }
+  .site-header-profiles { display: none; }
+  .site-header .header-toggle { display: flex; flex-shrink: 0; align-items: center; justify-content: center; width: 42px; height: 42px; padding: 0; background: #142b39; color: #fff; font-size: 25px; border: 0; border-radius: 4px; }
+  .site-nav-band { display: none; position: absolute; width: 100%; left: 0; box-shadow: 0 10px 16px rgba(10,30,40,.15); }
+  .site-header.header-show .site-nav-band { display: block; }
+  .site-header .navmenu > ul { flex-direction: column; gap: 0; max-height: calc(100svh - 76px); overflow-y: auto; padding: 8px 0; }
+  .site-header .navmenu a, .site-header .navmenu a:focus { justify-content: flex-start; padding: 13px 18px; min-height: 48px; border-bottom: 0; border-left: 3px solid transparent; }
+  .site-header .navmenu a:hover, .site-header .navmenu .active { border-left-color: #62c0e6; }
+  .site-page .hero .hero-layout { grid-template-columns: 1fr; gap: 32px; }
+  .site-page .hero-portrait { max-width: 350px; width: 100%; justify-self: center; }
+  .site-page .hero { padding: 44px 12px; }
+  .site-footer-inner { align-items: flex-start; flex-direction: column; }
+}
+@media (max-width: 575px) {
+  .site-brand { gap: 8px; }
+  .site-brand strong { font-size: 18px; }
+  .site-brand small { font-size: 10px; }
+  .site-brand img { width: 36px; height: 36px; }
+  .site-page .hero h1 { font-size: 38px; }
+  .site-page .hero p.hero-role { font-size: 19px; }
+  .site-page .hero p.hero-position { font-size: 13px; }
+  .site-page .hero p.hero-intro { font-size: 17px; }
+  .site-page .hero-portrait { max-width: 280px; }
+  .site-page .section-title, .site-page .highlights-heading { padding: 20px; }
+  .site-page .section-title h1 { font-size: 30px; }
+  .site-footer { padding: 26px 0; }
+}

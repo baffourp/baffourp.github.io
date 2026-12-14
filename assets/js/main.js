@@ -18,6 +18,9 @@
     document.querySelector('#header').classList.toggle('header-show');
     headerToggleBtn.classList.toggle('bi-list');
     headerToggleBtn.classList.toggle('bi-x');
+    const expanded = document.querySelector('#header').classList.contains('header-show');
+    headerToggleBtn.setAttribute('aria-expanded', String(expanded));
+    headerToggleBtn.setAttribute('aria-label', expanded ? 'Close navigation' : 'Open navigation');
   }
   headerToggleBtn.addEventListener('click', headerToggle);
 
@@ -251,7 +254,7 @@ document.querySelectorAll('#navmenu a[href^="#"]').forEach(link => {
 
   function navmenuScrollspy() {
     navmenulinks.forEach(navmenulink => {
-      if (!navmenulink.hash) return;
+      if (!navmenulink.hash || navmenulink.pathname !== window.location.pathname) return;
       let section = document.querySelector(navmenulink.hash);
       if (!section) return;
       let position = window.scrollY + 200;
