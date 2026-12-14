@@ -6,7 +6,7 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>George Baffour Pipim</title>
   <!-- meta content="" name="description"> -->
-  <meta name="description" content="George Baffour Pipim — PhD Computational Chemist at USC specializing in quantum chemistry, excited-state dynamics, and spectroscopic simulations.">
+  <meta name="description" content="George Baffour Pipim, Postdoctoral Research Associate at the University of Oklahoma. Research in QM/ML embedding, quantum chemistry, and molecular simulation. Open to work.">
   <meta content="" name="keywords">
 
   <!-- Favicons -->
@@ -27,6 +27,7 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/home-refresh.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: iPortfolio
@@ -111,24 +112,57 @@
 
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
-
-      <img src="assets/img/Fey.png" alt="" data-aos="fade-in" class="">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <img src="assets/img/Fey.png" alt="" fetchpriority="high">
+      <div class="container" data-aos="fade-up">
+        <div class="hero-status"><span aria-hidden="true"></span> Open to work &amp; research opportunities</div>
         <h2>George Baffour Pipim</h2>
-        <p style="background-color: rgb(241, 247, 247); padding: 10px; width: fit-content; color: rgb(138, 5, 5)">I'm a <span class="typed" data-typed-items=" Theoretical and Computational Chemist"></span></p>
-        <!--blockquote class="hero-quote">
-  <p>The underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are thus completely known, and the difficulty is only that the exact application of these laws leads to equations much too complicated to be soluble.</p>
-  <footer>— P. A. M. Dirac, Proc. R. Soc. Lond. A <b>123</b>, 714 (1929)</footer>
-</blockquote-->
-        <p style="margin-top: 350px;">
-          <em>
-            "What we observe is not nature itself, but nature exposed to our method of questioning."
-            — Werner Heisenberg
-          </em>
-        </p>
+        <p class="hero-role">Theoretical &amp; Computational Chemist</p>
+        <p class="hero-position">Postdoctoral Research Associate &middot; University of Oklahoma</p>
+        <p class="hero-intro">I develop quantum chemistry and machine learning methods to understand molecules in complex environments.</p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="site-button site-button-primary">Explore my research <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="mailto:baffourp@ou.edu?subject=CV%20request%20%E2%80%94%20George%20Baffour%20Pipim&amp;body=Hello%20Dr.%20Baffour%20Pipim%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20full%20CV.%0A%0AThank%20you." class="site-button site-button-light">Request my CV <i class="bi bi-envelope" aria-hidden="true"></i></a>
+          <a href="#contact" class="hero-contact">Get in touch</a>
+        </div>
+        <blockquote class="hero-quote">
+          <p>&ldquo;What we observe is not nature itself, but nature exposed to our method of questioning.&rdquo;</p>
+          <footer>&mdash; Werner Heisenberg</footer>
+        </blockquote>
       </div>
-    </section><!-- /Hero Section -->
+    </section>
+
+    <section id="featured-research" class="section research-highlights" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="highlights-heading">
+          <div><p class="section-kicker">Current work &amp; recent recognition</p><h2 id="featured-heading">Research in focus</h2></div>
+          <a href="#portfolio">View all projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <article class="research-card">
+              <a href="portfolio-qm-ml.html" class="research-card-image" aria-label="Explore the QM/ML embedding project"><img src="assets/img/portfolio/qm-ml-additive-partition.png" alt="Diagram of the quantum region, machine-learned environment, and their interactions." loading="lazy" width="1500" height="1205"></a>
+              <div class="research-card-body">
+                <p class="section-kicker">Method development</p>
+                <h3><a href="portfolio-qm-ml.html">Bridging quantum chemistry and machine learning</a></h3>
+                <p>I develop QM/ML embedding schemes that couple a quantum-mechanical region to a machine-learned environment, with applications to interfacial photochemistry.</p>
+                <a href="portfolio-qm-ml.html" class="research-card-link">Explore the method <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-6">
+            <article class="research-card">
+              <a href="#testimonials" class="research-card-image cover-highlight" aria-label="Read the PCCP front-cover news"><img src="assets/img/testimonials/pccp-2026-front-cover.jpg" alt="PCCP front cover featuring our carbon-edge spectroscopy research." loading="lazy" width="917" height="1200"></a>
+              <div class="research-card-body">
+                <p class="section-kicker">Front cover &middot; PCCP 2026</p>
+                <h3><a href="https://doi.org/10.1039/d6cp03527b" target="_blank" rel="noopener">Seeing molecular structure at the carbon edge</a></h3>
+                <p>Our study uses X-ray absorption and circular dichroism to connect electronic structure, conjugation, and chirality in unsaturated hydrocarbons.</p>
+                <a href="https://doi.org/10.1039/d6cp03527b" target="_blank" rel="noopener" class="research-card-link">Read the paper <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -151,7 +185,7 @@ Outside the lab, I'm interested in philosophy, spending time in nature, and cars
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="assets/img/dp.jpeg" class="img-fluid" alt="">
+            <img src="assets/img/dp.jpeg" class="img-fluid" alt="George Baffour Pipim" loading="lazy">
           </div>
           <div class="col-lg-8 content">
             <h2>Theoretical &amp; Computational Chemist.</h2>
@@ -174,7 +208,7 @@ Outside the lab, I'm interested in philosophy, spending time in nature, and cars
               <div class="col-lg-6">
                 <ul>
                   <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>PhD in Chemistry (August 2026)</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Work:</strong> <span>Available</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Availability:</strong> <span class="availability-text">Open to work</span></li>
                 </ul>
               </div>
             </div>
@@ -304,7 +338,7 @@ Outside the lab, I'm interested in philosophy, spending time in nature, and cars
         <div class="row">
 
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Sumary</h3>
+            <h3 class="resume-title">Summary</h3>
 
             <div class="resume-item pb-0">
               <h4>George Baffour Pipim</h4>
@@ -347,7 +381,9 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
             <h3 class="resume-title">Full CV</h3>
             <div class="resume-item">
-              <div class="CV"><a href="" class="nav-link scrollto" target="_blank"><button type="submit">Click to access</button></a></div>
+              <p>For my complete research experience, publications, teaching, and mentoring, please request a copy of my CV.</p>
+              <a href="mailto:baffourp@ou.edu?subject=CV%20request%20%E2%80%94%20George%20Baffour%20Pipim&amp;body=Hello%20Dr.%20Baffour%20Pipim%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20full%20CV.%0A%0AThank%20you." class="site-button site-button-primary">Click to request CV <i class="bi bi-envelope" aria-hidden="true"></i></a>
+              <p class="cv-help">Opens an email request to <a href="mailto:baffourp@ou.edu">baffourp@ou.edu</a>.</p>
             </div>
           </div>
 
@@ -360,8 +396,8 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
     <section id="portfolio" class="portfolio section light-background">
 
       <div class="container section-title" data-aos="fade-up">
-        <h2>Research</h2>
-        <p>Selected research projects.</p>
+        <h2>Selected Research Projects</h2>
+        <p>From method development to molecular applications: the questions I investigate and the tools I build.</p>
       </div>
 
       <div class="container">
@@ -377,15 +413,6 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Propellants">
-              <div class="portfolio-wrap">
-                <a href="portfolio-details.html">
-                  <img src="assets/img/portfolio/Picture1.png" class="img-fluid" alt="">
-                  <div class="portfolio-links">ILIS Propellants</div>
-                </a>
-              </div>
-            </div>
-
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Methods">
               <div class="portfolio-wrap">
                 <a href="portfolio-qm-ml.html">
@@ -393,38 +420,53 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
                   <div class="portfolio-links">Additive QM/ML Embedding</div>
                 </a>
               </div>
+              <p class="project-summary">I couple a quantum-mechanical region to a machine-learned environment through van der Waals and electrostatic interactions, developing methods for molecular systems in complex environments.</p>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Propellants">
+              <div class="portfolio-wrap">
+                <a href="portfolio-details.html">
+                  <img src="assets/img/portfolio/Picture1.png" class="img-fluid" alt="Molecular simulation of an ionic-liquid electrospray propellant." loading="lazy">
+                  <div class="portfolio-links">ILIS Propellants</div>
+                </a>
+              </div>
+              <p class="project-summary">I use <em>ab initio</em> molecular dynamics to investigate ionic-liquid fragmentation. The simulations identify pathways and timescales that inform multiscale electrospray-thruster models.</p>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Methods">
               <div class="portfolio-wrap">
                 <a href="portfolio-details2.html">
-                  <img src="assets/img/portfolio/cat2.png" class="img-fluid" alt="">
+                  <img src="assets/img/portfolio/cat2.png" class="img-fluid" alt="Comparison of quantum-chemical methods for excited-state properties." loading="lazy">
                   <div class="portfolio-links">Excited-state Methods</div>
                 </a>
               </div>
+              <p class="project-summary">I benchmark density functionals against coupled-cluster calculations and experimental spectra to identify reliable methods for modeling chromophores and exciplexes.</p>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Drug">
               <div class="portfolio-wrap">
                 <a href="portfolio-details3.html">
-                  <img src="assets/img/portfolio/steroid.png" class="img-fluid" alt="">
+                  <img src="assets/img/portfolio/steroid.png" class="img-fluid" alt="Reaction scheme for the formation of steroidal molecular frameworks." loading="lazy">
                   <div class="portfolio-links">Steroidal Drug Design</div>
                 </a>
               </div>
+              <p class="project-summary">I map reaction pathways and selectivity in cycloaddition reactions to understand routes to steroidal molecular frameworks and pharmaceutical precursors.</p>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Drug">
               <div class="portfolio-wrap">
-                <img src="assets/img/portfolio/porphrin.jpg" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/porphrin.jpg" class="img-fluid" alt="Cobalt porphyrin molecular system studied with excited-state dynamics." loading="lazy">
                 <div class="portfolio-links">Photodissociation of Cobalt Porphyrin (COPPiX<sup>+</sup>)</div>
               </div>
+              <p class="project-summary">I use excited-state dynamics to investigate relaxation and fragmentation in cobalt porphyrins, connecting simulated pathways with ultrafast photodissociation experiments.</p>
             </div>
 
             <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-Materials">
               <div class="portfolio-wrap">
-                <img src="assets/img/portfolio/xcd.png" class="img-fluid" alt="">
+                <img src="assets/img/portfolio/xcd.png" class="img-fluid" alt="Calculated X-ray spectra probing molecular electronic structure and chirality." loading="lazy">
                 <div class="portfolio-links">Core-level Spectroscopy</div>
               </div>
+              <p class="project-summary">I simulate carbon-edge X-ray absorption and circular dichroism to connect spectral signatures with electronic structure, conjugation, and molecular chirality.</p>
             </div>
 
           </div><!-- /isotope-container -->
@@ -649,82 +691,40 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
 
     <!-- Contact Section -->
     <section id="contact" class="contact section">
-
       <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Have an idea, opportunity, or shared interest you'd like to talk about? Send me a message — I'm always happy to connect and exchange ideas.</p>
+        <h2>Let&rsquo;s connect</h2>
+        <p>I welcome conversations about research positions, scientific collaborations, and opportunities in quantum chemistry, QM/ML, and molecular simulation.</p>
       </div>
-
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4">
-
-          <div class="col-lg-5">
-            <div class="info-wrap">
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h3>Address</h3>
-                  <p>Oklahoma City, OK</p>
-                </div>
+          <div class="col-lg-6">
+            <div class="contact-panel h-100">
+              <p class="section-kicker">Open to work</p>
+              <h3>Have an opportunity in mind?</h3>
+              <p>Get in touch to discuss my research, a potential role, or a collaboration. My full CV is available on request.</p>
+              <div class="contact-actions">
+                <a href="mailto:baffourp@ou.edu" class="site-button site-button-primary"><i class="bi bi-envelope" aria-hidden="true"></i> Email me</a>
+                <a href="mailto:baffourp@ou.edu?subject=CV%20request%20%E2%80%94%20George%20Baffour%20Pipim&amp;body=Hello%20Dr.%20Baffour%20Pipim%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20full%20CV.%0A%0AThank%20you." class="site-button site-button-outline">Request CV</a>
               </div>
-
-              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h3>Email Us</h3>
-                  <p>baffourp@ou.edu</p>
-                </div>
+              <p class="contact-email"><a href="mailto:baffourp@ou.edu">baffourp@ou.edu</a></p>
+              <p class="mb-0"><i class="bi bi-geo-alt" aria-hidden="true"></i> Oklahoma City, OK</p>
+              <div class="contact-profiles">
+                <a href="https://scholar.google.com/citations?user=zI0VEhkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/george-baffour-pipim-0790ba162/" target="_blank" rel="noopener">LinkedIn <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
               </div>
-
-              <iframe
-                src="https://www.google.com/maps?q=Oklahoma%20City%2C%20OK&amp;output=embed"
-                style="border:0; width:100%; height:270px;"
-                allowfullscreen
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
             </div>
           </div>
-
-          <div class="col-lg-7">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <label for="name-field" class="pb-2">Your Name</label>
-                  <input type="text" name="name" id="name-field" class="form-control" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <label for="email-field" class="pb-2">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="subject-field" class="pb-2">Subject</label>
-                  <input type="text" class="form-control" name="subject" id="subject-field" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <label for="message-field" class="pb-2">Message</label>
-                  <textarea class="form-control" name="message" rows="10" id="message-field" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-            </form>
+          <div class="col-lg-6">
+            <div class="location-panel h-100">
+              <i class="bi bi-geo-alt location-icon" aria-hidden="true"></i>
+              <p class="section-kicker">Based in</p>
+              <h3>Oklahoma City, OK</h3>
+              <p>Postdoctoral Research Associate<br>Department of Chemistry and Biochemistry<br>University of Oklahoma</p>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Oklahoma%20City%2C%20OK" target="_blank" rel="noopener">View on Google Maps <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+            </div>
           </div>
-
         </div>
       </div>
-
     </section><!-- /Contact Section -->
 
   </main>
@@ -737,7 +737,6 @@ Formation of Synthetically- and Pharmaceutically Relevant Precursors </p>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
